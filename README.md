@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi there 👋
+
+## About Me:
+- 🚀 Full-stack developer
+- 💡 Passionate about clean code
+- 📧 How to reach me: mintetefera26@gmail.com
+
+## Tech Stack:
+C#, JavaScript, Python, TypeScript, React, Node.js
+
+## Connect:
+- [LinkedIn](https://www.linkedin.com/in/mintesinot-tefera-0a2043197/)
