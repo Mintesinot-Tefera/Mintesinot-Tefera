@@ -2,7 +2,7 @@
 
 ### 🚀 Backend Developer | Node.js • Python • REST APIs • AI Systems
 
-I'm a **Backend Developer with 3+ years of software engineering experience**, focused on building scalable, reliable, and production-ready backend systems.
+I'm a **Backend Developer with 5+ years of software engineering experience**, focused on building scalable, reliable, and production-ready backend systems.
 
 I enjoy turning complex requirements into **clean APIs, efficient architectures, and maintainable software**. I've worked across AI-powered applications, financial systems, and full-stack projects.
 
